@@ -1,0 +1,1 @@
+import "../packages/paperclip-adapter/tests/smoke.test.mjs";

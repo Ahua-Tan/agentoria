@@ -10,6 +10,7 @@
   },
   "scripts": {
     "check": "node scripts/check-repository.mjs",
-    "test:model-gateway": "node scripts/test-model-gateway.mjs"
+    "test:model-gateway": "node scripts/test-model-gateway.mjs",
+    "test:paperclip-adapter": "node scripts/test-paperclip-adapter.mjs"
   }
 }
