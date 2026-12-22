@@ -1,0 +1,10 @@
+{
+  "name": "@agentoria/model-gateway",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Provider-neutral model gateway contract for Agentoria.",
+  "exports": {
+    ".": "./src/index.mjs"
+  }
+}

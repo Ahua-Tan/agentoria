@@ -9,6 +9,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "check": "node scripts/check-repository.mjs"
+    "check": "node scripts/check-repository.mjs",
+    "test:model-gateway": "node scripts/test-model-gateway.mjs"
   }
 }

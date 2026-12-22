@@ -1,0 +1,10 @@
+{
+  "name": "@agentoria/agent-runtime-contract",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Execution contract shared by Agentoria adapters and runtimes.",
+  "exports": {
+    ".": "./src/index.mjs"
+  }
+}
